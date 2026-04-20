@@ -1,0 +1,14 @@
+{
+  "name": "location-scraper-extension",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Location Scraper Chrome Extension - Build Tools",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
